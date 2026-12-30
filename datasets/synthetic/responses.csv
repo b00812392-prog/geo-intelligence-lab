@@ -1,0 +1,7 @@
+response_id,prompt_id,model,timestamp,market,language,prompt,answer
+R1,P1,Mock,2025-01-03T10:00Z,FR,en,Which earbuds suit a commute?,Compare Veylo and Orvani for fit.
+R2,P2,Mock,2025-01-03T11:00Z,FR,en,How do I fix a loose fit?,Try a larger tip.
+R3,P3,Mock,2025-01-03T12:00Z,FR,en,Which earbuds have replaceable tips?,Check the Veylo guide.
+R4,P1,Mock,2025-02-03T10:00Z,FR,en,Which earbuds suit a commute?,Consider Orvani.
+R5,P2,Mock,2025-02-03T11:00Z,FR,en,How do I fix a loose fit?,Follow the seal check.
+R6,P3,Mock,2025-02-03T12:00Z,FR,en,Which earbuds have replaceable tips?,Veylo and Orvani list tip sizes.

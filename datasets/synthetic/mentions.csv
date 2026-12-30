@@ -1,0 +1,13 @@
+response_id,brand,brand_mention
+R1,Veylo,1
+R1,Orvani,1
+R2,Veylo,0
+R2,Orvani,0
+R3,Veylo,1
+R3,Orvani,0
+R4,Veylo,0
+R4,Orvani,1
+R5,Veylo,0
+R5,Orvani,0
+R6,Veylo,1
+R6,Orvani,1

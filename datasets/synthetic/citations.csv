@@ -1,0 +1,7 @@
+response_id,citation_url,citation_domain
+R1,https://veylo.example/fit,veylo.example
+R1,https://veylo.example/fit,veylo.example
+R1,https://review.example/test,review.example
+R4,https://review.example/test,review.example
+R5,https://veylo.example/fit,veylo.example
+R6,https://orvani.example/tips,orvani.example
